@@ -11,7 +11,7 @@ For questions, integration problems or bug reports, contact Futurae support at [
 Please include in your request:
 
 - SDK version
-- iOS version
+- iOS version and device model
 - Steps to reproduce
 - Logs, with all secrets removed
 
